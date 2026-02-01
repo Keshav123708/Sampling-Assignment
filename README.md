@@ -51,9 +51,18 @@ The following five machine learning models were trained:
 ---
 
 ## Results
-Each sampling technique was applied to each machine learning model, and
-accuracy was calculated. The results were compared in a tabular format to
-analyze the impact of different sampling strategies on model performance.
+
+The accuracy obtained for each machine learning model using different
+sampling techniques is shown below:
+
+| Model | Sampling1 | Sampling2 | Sampling3 | Sampling4 | Sampling5 |
+|------|-----------|-----------|-----------|-----------|-----------|
+| M1 (Logistic Regression) | 90.18 | 89.85 | 90.18 | 90.18 | 90.02 |
+| M2 (Decision Tree) | 97.05 | 97.05 | 97.22 | 97.05 | 96.89 |
+| M3 (Random Forest) | 99.51 | 99.02 | 99.35 | 99.02 | 99.02 |
+| M4 (KNN) | 82.16 | 83.31 | 82.82 | 82.65 | 82.82 |
+| M5 (SVM) | 64.32 | 63.99 | 64.48 | 63.99 | 64.48 |
+
 
 ---
 
@@ -83,3 +92,10 @@ accuracy and reliability.
 3. Open `sampling_assignment.ipynb`
 4. Run all cells sequentially
 
+
+---
+
+## Author
+**Keshav Sharma**  
+Third Year Undergraduate Student  
+Sampling Assignment – Machine Learning
